@@ -1,0 +1,15 @@
+../App/time_task.c:29:13:post_from_isr	2
+../App/time_task.c:38:6:HAL_RTCEx_WakeUpTimerEventCallback	1
+../App/time_task.c:45:6:HAL_RTC_AlarmAEventCallback	1
+../App/time_task.c:52:13:snooze_cb	1
+../App/time_task.c:59:6:time_request_set	1
+../App/time_task.c:65:6:time_request_alarm	1
+../App/time_task.c:71:6:time_request_snooze	1
+../App/time_task.c:83:14:time_get_alarm	1
+../App/time_task.c:95:13:save_alarm	1
+../App/time_task.c:104:16:weekday_of	3
+../App/time_task.c:113:13:read_rtc	1
+../App/time_task.c:124:13:write_rtc	1
+../App/time_task.c:141:13:apply_alarm	2
+../App/time_task.c:160:13:time_task	7
+../App/time_task.c:239:6:time_task_start	4

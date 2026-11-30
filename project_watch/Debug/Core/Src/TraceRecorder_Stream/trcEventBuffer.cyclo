@@ -1,0 +1,9 @@
+../Core/Src/TraceRecorder_Stream/trcEventBuffer.c:15:13:xTraceEventBufferInitialize	1
+../Core/Src/TraceRecorder_Stream/trcEventBuffer.c:50:20:prvTraceEventBufferPop	1
+../Core/Src/TraceRecorder_Stream/trcEventBuffer.c:66:20:prvTraceEventBufferAllocPop	2
+../Core/Src/TraceRecorder_Stream/trcEventBuffer.c:91:13:xTraceEventBufferAlloc	15
+../Core/Src/TraceRecorder_Stream/trcEventBuffer.c:256:13:xTraceEventBufferAllocCommit	1
+../Core/Src/TraceRecorder_Stream/trcEventBuffer.c:272:13:xTraceEventBufferPush	16
+../Core/Src/TraceRecorder_Stream/trcEventBuffer.c:395:13:xTraceEventBufferTransferAll	4
+../Core/Src/TraceRecorder_Stream/trcEventBuffer.c:463:13:xTraceEventBufferTransferChunk	6
+../Core/Src/TraceRecorder_Stream/trcEventBuffer.c:531:13:xTraceEventBufferClear	1

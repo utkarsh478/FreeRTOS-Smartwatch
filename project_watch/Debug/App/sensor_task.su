@@ -1,0 +1,5 @@
+../App/sensor_task.c:47:13:report	48	static
+../App/sensor_task.c:58:17:median_interval	24	static
+../App/sensor_task.c:70:13:process_sample	40	static
+../App/sensor_task.c:162:13:sensor_task	152	static
+../App/sensor_task.c:212:6:sensor_task_start	24	static,ignoring_inline_asm

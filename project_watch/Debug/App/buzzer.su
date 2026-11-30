@@ -1,0 +1,5 @@
+../App/buzzer.c:21:13:sound	16	static
+../App/buzzer.c:27:13:pattern_cb	24	static
+../App/buzzer.c:40:6:buzzer_init	24	static,ignoring_inline_asm
+../App/buzzer.c:49:6:buzzer_ring_start	24	static
+../App/buzzer.c:57:6:buzzer_ring_stop	16	static

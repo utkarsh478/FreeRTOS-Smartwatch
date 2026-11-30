@@ -1,0 +1,7 @@
+../Core/Src/TraceRecorder_Stream/trcPrint.c:21:13:xTracePrintInitialize	1
+../Core/Src/TraceRecorder_Stream/trcPrint.c:37:13:xTracePrint	5
+../Core/Src/TraceRecorder_Stream/trcPrint.c:61:13:xTraceConsoleChannelPrintF	4
+../Core/Src/TraceRecorder_Stream/trcPrint.c:88:13:xTracePrintCompactF	13
+../Core/Src/TraceRecorder_Stream/trcPrint.c:166:13:xTracePrintF	2
+../Core/Src/TraceRecorder_Stream/trcPrint.c:185:13:xTraceVPrintF	8
+../Core/Src/TraceRecorder_Stream/trcPrint.c:229:20:prvTraceVPrintF	10

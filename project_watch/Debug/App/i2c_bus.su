@@ -1,0 +1,6 @@
+../App/i2c_bus.c:16:6:i2c_bus_init	16	static,ignoring_inline_asm
+../App/i2c_bus.c:25:6:i2c_bus_lock	8	static
+../App/i2c_bus.c:31:6:i2c_bus_unlock	8	static
+../App/i2c_bus.c:37:6:i2c_bus_check	48	static
+../App/i2c_bus.c:50:6:i2c_read	40	static
+../App/i2c_bus.c:61:6:i2c_write	40	static

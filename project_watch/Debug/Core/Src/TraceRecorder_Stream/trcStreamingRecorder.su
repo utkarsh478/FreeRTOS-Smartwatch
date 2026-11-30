@@ -1,0 +1,16 @@
+../Core/Src/TraceRecorder_Stream/trcStreamingRecorder.c:136:13:xTraceInitialize	16	static
+../Core/Src/TraceRecorder_Stream/trcStreamingRecorder.c:281:13:xTraceHeaderInitialize	24	static
+../Core/Src/TraceRecorder_Stream/trcStreamingRecorder.c:353:13:xTraceEnable	32	static
+../Core/Src/TraceRecorder_Stream/trcStreamingRecorder.c:415:13:xTraceDisable	8	static
+../Core/Src/TraceRecorder_Stream/trcStreamingRecorder.c:438:13:xTraceGetEventBuffer	16	static
+../Core/Src/TraceRecorder_Stream/trcStreamingRecorder.c:452:13:xTraceTzCtrl	24	static
+../Core/Src/TraceRecorder_Stream/trcStreamingRecorder.c:500:32:prvIs64bit	4	static
+../Core/Src/TraceRecorder_Stream/trcStreamingRecorder.c:506:13:prvSetRecorderEnabled	32	static,ignoring_inline_asm
+../Core/Src/TraceRecorder_Stream/trcStreamingRecorder.c:551:13:prvSetRecorderDisabled	24	static,ignoring_inline_asm
+../Core/Src/TraceRecorder_Stream/trcStreamingRecorder.c:571:13:prvTraceStoreHeader	8	static
+../Core/Src/TraceRecorder_Stream/trcStreamingRecorder.c:577:13:prvTraceStoreTimestampInfo	8	static
+../Core/Src/TraceRecorder_Stream/trcStreamingRecorder.c:583:13:prvTraceStoreEntryTable	40	static
+../Core/Src/TraceRecorder_Stream/trcStreamingRecorder.c:614:13:prvTraceStoreStartEvent	24	static
+../Core/Src/TraceRecorder_Stream/trcStreamingRecorder.c:630:16:prvIsValidCommand	24	static
+../Core/Src/TraceRecorder_Stream/trcStreamingRecorder.c:658:13:prvProcessCommand	16	static
+../Core/Src/TraceRecorder_Stream/trcStreamingRecorder.c:678:20:prvVerifySizeAlignment	16	static

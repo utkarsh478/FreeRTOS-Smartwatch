@@ -1,0 +1,7 @@
+../Core/Src/TraceRecorder_Stream/trcError.c:24:13:xTraceErrorInitialize	16	static
+../Core/Src/TraceRecorder_Stream/trcError.c:40:13:xTraceWarning	16	static
+../Core/Src/TraceRecorder_Stream/trcError.c:60:13:xTraceError	16	static
+../Core/Src/TraceRecorder_Stream/trcError.c:89:13:xTraceErrorGetLast	16	static
+../Core/Src/TraceRecorder_Stream/trcError.c:103:13:xTraceErrorClear	4	static
+../Core/Src/TraceRecorder_Stream/trcError.c:117:20:prvTraceErrorPrint	32	static
+../Core/Src/TraceRecorder_Stream/trcError.c:181:20:prvTraceErrorGetDescription	16	static

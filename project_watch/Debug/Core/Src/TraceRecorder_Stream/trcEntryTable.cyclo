@@ -1,0 +1,10 @@
+../Core/Src/TraceRecorder_Stream/trcEntryTable.c:37:13:xTraceEntryIndexTableInitialize	1
+../Core/Src/TraceRecorder_Stream/trcEntryTable.c:47:13:xTraceEntryTableInitialize	3
+../Core/Src/TraceRecorder_Stream/trcEntryTable.c:78:13:xTraceEntryCreate	4
+../Core/Src/TraceRecorder_Stream/trcEntryTable.c:125:13:xTraceEntryDelete	2
+../Core/Src/TraceRecorder_Stream/trcEntryTable.c:166:13:xTraceEntryFind	3
+../Core/Src/TraceRecorder_Stream/trcEntryTable.c:195:13:xTraceEntrySetSymbol	3
+../Core/Src/TraceRecorder_Stream/trcEntryTable.c:230:13:xTraceEntryGetCount	1
+../Core/Src/TraceRecorder_Stream/trcEntryTable.c:243:13:xTraceEntryGetAtIndex	1
+../Core/Src/TraceRecorder_Stream/trcEntryTable.c:393:20:prvEntryIndexInitialize	2
+../Core/Src/TraceRecorder_Stream/trcEntryTable.c:407:20:prvEntryIndexTake	2

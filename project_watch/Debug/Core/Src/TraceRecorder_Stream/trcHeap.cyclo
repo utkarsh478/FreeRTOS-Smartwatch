@@ -1,0 +1,3 @@
+../Core/Src/TraceRecorder_Stream/trcHeap.c:16:13:xTraceHeapCreate	1
+../Core/Src/TraceRecorder_Stream/trcHeap.c:27:13:xTraceHeapAlloc	5
+../Core/Src/TraceRecorder_Stream/trcHeap.c:64:13:xTraceHeapFree	4

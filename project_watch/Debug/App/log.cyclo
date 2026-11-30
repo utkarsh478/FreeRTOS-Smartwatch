@@ -1,0 +1,2 @@
+../App/log.c:16:6:log_init	2
+../App/log.c:22:6:log_print	2

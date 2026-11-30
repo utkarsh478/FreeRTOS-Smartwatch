@@ -1,0 +1,2 @@
+../Core/Src/TraceRecorder_Stream/streamports/Jlink_RTT/trcStreamPort.c:23:13:xTraceStreamPortInitialize	2
+../Core/Src/TraceRecorder_Stream/streamports/Jlink_RTT/trcStreamPort.c:35:13:xTraceStreamPortOnEnable	5

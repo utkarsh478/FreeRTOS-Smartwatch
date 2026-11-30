@@ -1,0 +1,5 @@
+../Core/Src/TraceRecorder_Stream/trcStackMonitor.c:21:13:xTraceStackMonitorInitialize	2
+../Core/Src/TraceRecorder_Stream/trcStackMonitor.c:42:13:xTraceStackMonitorAdd	4
+../Core/Src/TraceRecorder_Stream/trcStackMonitor.c:81:13:xTraceStackMonitorRemove	6
+../Core/Src/TraceRecorder_Stream/trcStackMonitor.c:132:13:xTraceStackMonitorGetAtIndex	1
+../Core/Src/TraceRecorder_Stream/trcStackMonitor.c:152:13:xTraceStackMonitorReport	5

@@ -1,0 +1,2 @@
+../App/max30100.c:25:6:max30100_init	8
+../App/max30100.c:68:9:max30100_read_ir	8

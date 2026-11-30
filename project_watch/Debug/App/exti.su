@@ -1,0 +1,2 @@
+../App/exti.c:20:6:button_is_down	16	static
+../App/exti.c:25:6:HAL_GPIO_EXTI_Callback	32	static,ignoring_inline_asm

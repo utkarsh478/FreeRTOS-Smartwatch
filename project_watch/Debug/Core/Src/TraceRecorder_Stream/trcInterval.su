@@ -1,0 +1,4 @@
+../Core/Src/TraceRecorder_Stream/trcInterval.c:16:13:xTraceIntervalChannelSetCreate	32	static
+../Core/Src/TraceRecorder_Stream/trcInterval.c:38:13:xTraceIntervalChannelCreate	40	static
+../Core/Src/TraceRecorder_Stream/trcInterval.c:62:13:xTraceIntervalStart	24	static
+../Core/Src/TraceRecorder_Stream/trcInterval.c:78:13:xTraceIntervalStop	16	static

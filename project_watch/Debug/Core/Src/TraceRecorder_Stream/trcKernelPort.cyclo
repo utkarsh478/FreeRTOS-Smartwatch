@@ -1,0 +1,12 @@
+../Core/Src/TraceRecorder_Stream/trcKernelPort.c:130:13:xTraceKernelPortGetUnusedStack	1
+../Core/Src/TraceRecorder_Stream/trcKernelPort.c:139:13:xTraceKernelPortDelay	1
+../Core/Src/TraceRecorder_Stream/trcKernelPort.c:146:15:xTraceKernelPortIsSchedulerSuspended	1
+../Core/Src/TraceRecorder_Stream/trcKernelPort.c:169:13:xTraceKernelPortInitialize	2
+../Core/Src/TraceRecorder_Stream/trcKernelPort.c:186:13:xTraceKernelPortEnable	4
+../Core/Src/TraceRecorder_Stream/trcKernelPort.c:233:8:TzCtrl	1
+../Core/Src/TraceRecorder_Stream/trcKernelPort.c:245:13:xTraceKernelPortSetTaskMonitorData	1
+../Core/Src/TraceRecorder_Stream/trcKernelPort.c:269:13:xTraceKernelPortGetTaskMonitorData	1
+../Core/Src/TraceRecorder_Stream/trcKernelPort.c:302:6:vTraceSetQueueName	1
+../Core/Src/TraceRecorder_Stream/trcKernelPort.c:307:6:vTraceSetSemaphoreName	1
+../Core/Src/TraceRecorder_Stream/trcKernelPort.c:312:6:vTraceSetMutexName	1
+../Core/Src/TraceRecorder_Stream/trcKernelPort.c:342:19:xTraceKernelPortGetSystemHeapHandle	1
